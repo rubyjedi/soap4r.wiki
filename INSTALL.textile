@@ -15,7 +15,10 @@ h2. Dependencies
 * Testing Dependency: rubyjedi-testunitxml
  gem install rubyjedi-testunitxml
 
-h2. Testing Notes (NaHi's Test::Unit Test Suite [soap / wsdl / xsd] -- DOES NOT cover interopR2, interopR4, sm11, or NaHi's samples )
+h2. Testing Notes
+
+<b>Test::Unit</b> Test Suite [soap / wsdl / xsd]
+These Testing Notes DO NOT cover interopR2, interopR4, sm11, or NaHi's samples
 
 Ruby 1.8.6
 All tests are passing.
