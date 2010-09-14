@@ -1,3 +1,15 @@
-This is a forked repository. Have a look at
-        "felipec's soap4r wiki":/felipec/soap4r
-        for more information.
+h1. rubyjedi-soap4r
+
+h2. Description
+
+This is an updated fork of soap4r by NAKAMURA, Hiroshi (The original soap4r, v1.5.8 is at http://dev.ctor.org/soap4r), which aims to be compatible with Ruby 1.8.8, 1.9.2, and later.
+
+h2. Warnings
+
+As this is a work-in-progress, this code will likely cause you grief while the code base is stabilized. 
+
+h2. Task Priorities
+
+* Get the Regression Test Suite 100% Functional under Ruby 1.8 via 'rake test'.
+* Refactor as necessary for Ruby 1.9, now that we have usable tests.
+* Refactor again for JRuby.
