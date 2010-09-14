@@ -2,7 +2,7 @@ h1. rubyjedi-soap4r
 
 h2. Description
 
-This is an updated fork of soap4r which aims to maintain forward compatibility with Ruby 1.8, 1.9, and above.
+This is an updated fork of soap4r which aims to maintain forward compatibility with Ruby 1.8, 1.9, and JRuby.
 
 The original soap4r by NAKAMURA, Hiroshi, v1.5.8 is at "http://dev.ctor.org/soap4r":http://dev.ctor.org/soap4r .
 
