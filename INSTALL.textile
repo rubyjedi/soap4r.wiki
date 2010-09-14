@@ -1,5 +1,9 @@
 h2. Installation Notes
 
+h2. Quick Install via Rubygems
+
+* gem install rubyjedi-soap4r
+
 h2. Dependencies
 
 * Runtime Dependency: httpclient
