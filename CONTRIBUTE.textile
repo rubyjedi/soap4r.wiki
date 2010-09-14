@@ -1,12 +1,11 @@
-Fork the code, install the dependencies as mentioned in the INSTALL document.
+Fork the code, install the dependencies as mentioned in the INSTALL document. See 'rake -T' for all possible commands.
 
-rake -T for all possible commands.
+h2. Test Commands
 
 * rake test:surface
- Does the top-level tests. This task really only exists to make sure you've got a minimally functional environment.
-
+** Does the top-level tests. This task really only exists to make sure you've got a minimally functional environment.
 * rake test:deep
- Does the full regression test suite.
+** Does the full regression test suite. 
 
 h2. Optional Environment Flags
 
