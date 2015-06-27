@@ -1,7 +1,11 @@
 # Benchmarks as of 2015-June-27
 
 ## Just for giggles
-OK, so I was curious to see how Soap4R-ng stacks up. I pulled down the Benchmarks that [Handsoap](https://github.com/unwire/handsoap) uses, and wow, the numbers are surprisingly close. Looks like a great performance boost can be expected from Curb.
+OK, so I was curious to see how Soap4R-ng stacks up. I pulled down the Benchmarks that [Handsoap](https://github.com/unwire/handsoap) uses, and wow, the numbers are surprisingly close. Looks like a great performance boost can be expected from Curb, and I hope to get that in place soon.
+
+What's surprised me a bit is the performance difference between Nokogiri and Ox parsers -- I expected Ox to fare much better than these numbers show, and I'll be going over that parser code to see if there's anything I can do to speed that up.
+
+No disrespect to the authors of Handsoap, BTW. Whereas I'd suggest Handsoap or Savon for "new" projects, I am maintaining Soap4R-ng primarily to provide an upgrade path to extend the life of already-built (legacy) systems -- particularly those that are being forced to move away from older Ruby implementations.
 
 ### Using HTTPClient and OX Parser
 [lalee@ufo soap4r]$ SOAP4R_PARSERS=oxparser bundle exec ruby benchmark*rb 1000
