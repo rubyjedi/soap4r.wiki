@@ -4,7 +4,7 @@ h2. Description
 
 This is an updated fork of soap4r which aims to maintain forward compatibility with Ruby 1.8, 1.9, and JRuby.
 
-The original soap4r by NAKAMURA, Hiroshi, v1.5.8 is at "http://dev.ctor.org/soap4r":http://dev.ctor.org/soap4r .
+The original soap4r by NAKAMURA, Hiroshi, v1.5.8 was published at "http://dev.ctor.org/soap4r":http://dev.ctor.org/soap4r -- which is no longer available. Instead, try this "Wayback Machine Link":https://web.archive.org/web/20101212040735/http://dev.ctor.org/soap4r/wiki/ to review some of his original documentation.
 
 h2. Warnings
 
